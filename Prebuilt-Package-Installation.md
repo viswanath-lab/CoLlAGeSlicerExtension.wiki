@@ -1,0 +1,5 @@
+****# Installation****
+
+1. Download the prebuilt 3D Slicer extention from www.collageradiomics.com
+2. Extract the contents 27526-win-amd64-COLIAGE-git8ab9ffa-2018-10-30.zip to any temporary local folder on your HDD.
+3. Copy the contents of the extracted folder to the 3D Slicer installation folder (e.g. C:\Program Files\Slicer 4.11.0-2018-10-28).

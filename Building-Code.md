@@ -1,9 +1,4 @@
-Welcome to the SlicerExtension_ColiageFilter wiki!
-
-
-******# # Building Collage from code:******
-
-- Check out and Build 3D Slicer by following the build instructions on 
+- Check out and build 3D Slicer by following the build instructions on 
 https://www.slicer.org/wiki/Documentation/Nightly/Developers/Build_Instructions#Common_Prerequisites_2
 - Clone the Collage extension code on https://github.com/algohary/SlicerExtension_ColiageFilter
 - If you want to build the code for debug mode, you will have to create a separate folder for it and link it to the debug folder of 3D Slicer.

@@ -11,11 +11,10 @@ Instructions (as of 19 Nov 2018, for Slicer v4.11):
 * Find the installed plugin bly clicking Modules -> COLlAGE Texture Radiomics
 Note that just trying to load the ZIP file into Slicer does not appear to work consistently, the above steps have been tested by us as an alternative.
 
-Instructions for building COLlAGe from this source code are also [available](https://github.com/ccipd/CoLlAGeSlicerExtension/wiki/Building-Code).
+
+# Usage for CLI executable
 
 Fully compiled command line executables for Unix and Windows are also available (including sample data): https://github.com/ccipd/CoLlAGeSlicerExtension/releases/download/2/COLLAGE_executable.zip
-
-Usage for CLI executable:
 
 > ../CollageFeatureExtractor2D.exe "inImage.mha" "inMask.mha" 2 "outImage.mha"
 CLI executable takes the following 4 inputs:

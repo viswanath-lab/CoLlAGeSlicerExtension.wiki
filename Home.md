@@ -1,2 +1,3 @@
-Welcome to the SlicerExtension_ColiageFilter wiki!
-[Installation](https://github.com/algohary/SlicerExtension_ColiageFilter/wiki/Prebuilt-Package-Installation)
+* How to [install and run COLlAGe](https://github.com/ccipd/CoLlAGeSlicerExtension/wiki/Prebuilt-Package-Installation)
+* How to [build the COLlAGe plugin for 3D Slicer](https://github.com/ccipd/CoLlAGeSlicerExtension/wiki/Building-Code)
+* [Version history](https://github.com/ccipd/CoLlAGeSlicerExtension/wiki/Version-History)
